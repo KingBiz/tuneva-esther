@@ -624049,15 +624049,17 @@
       "lastTapAt": 0
     },
     "USER-f7aee9a59ceda66b4165cd76": {
-      "balance": 3000,
+      "balance": 4750,
       "todayDate": "2026-11-28",
-      "todayEarnings": 3000,
+      "todayEarnings": 4750,
       "tapPoints": 10500,
       "tapCount": 30,
       "tapDailyPoints": 10500,
       "tapDailyEarnings": 3000,
-      "videoEarnings": 0,
-      "claimedVideos": [],
+      "videoEarnings": 1750,
+      "claimedVideos": [
+        "bigger-escapes"
+      ],
       "processedEvents": [
         "0b11d12b-c11d-48f5-b1d1-4be67180de83",
         "fbac1aca-b4b3-4925-ad9e-3c2c2bc375da",
@@ -624088,9 +624090,18 @@
         "fd2077bc-dd60-440f-9896-1eb05df7d1da",
         "7ec9a8dd-eb48-4ea6-9b14-71a04553f6f4",
         "6d2b480b-bf24-4b30-b887-38f538121368",
-        "89410cb0-4dc5-4747-9738-daf969cf1d4d"
+        "89410cb0-4dc5-4747-9738-daf969cf1d4d",
+        "6dd19b02-5d4f-4d29-9b25-e2ce2a34b30d"
       ],
       "history": [
+        {
+          "id": "6dd19b02-5d4f-4d29-9b25-e2ce2a34b30d",
+          "title": "Video Rewards",
+          "subtitle": "For Bigger Escapes",
+          "amount": 1750,
+          "date": "2026-11-28T21:17:06.719Z",
+          "currency": "NGN"
+        },
         {
           "id": "89410cb0-4dc5-4747-9738-daf969cf1d4d",
           "title": "Tap Rewards",
