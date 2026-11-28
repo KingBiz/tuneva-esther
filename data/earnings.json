@@ -623442,23 +623442,33 @@
       "lastTapAt": 0
     },
     "USER-9209e159d8feb52e1da1d9a3": {
-      "balance": 3500,
+      "balance": 5250,
       "todayDate": "2026-11-28",
-      "todayEarnings": 3500,
+      "todayEarnings": 5250,
       "tapPoints": 0,
       "tapCount": 0,
       "tapDailyPoints": 0,
       "tapDailyEarnings": 0,
-      "videoEarnings": 3500,
+      "videoEarnings": 5250,
       "claimedVideos": [
         "bigger-fun",
-        "bigger-escapes"
+        "bigger-escapes",
+        "bigger-joyrides"
       ],
       "processedEvents": [
         "e21a1d23-72e7-4fcd-9c57-954efe70e0e0",
-        "d7e974cf-953d-4ae5-885e-6a945906b291"
+        "d7e974cf-953d-4ae5-885e-6a945906b291",
+        "e8e79a96-9497-491b-9f78-053058f20797"
       ],
       "history": [
+        {
+          "id": "e8e79a96-9497-491b-9f78-053058f20797",
+          "title": "Video Rewards",
+          "subtitle": "For Bigger Joyrides",
+          "amount": 1750,
+          "date": "2026-11-28T20:54:25.928Z",
+          "currency": "NGN"
+        },
         {
           "id": "d7e974cf-953d-4ae5-885e-6a945906b291",
           "title": "Video Rewards",
