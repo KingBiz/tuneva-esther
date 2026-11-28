@@ -623712,13 +623712,13 @@
       "lastTapAt": 0
     },
     "USER-9209e159d8feb52e1da1d9a3": {
-      "balance": 7000,
+      "balance": 7100,
       "todayDate": "2026-11-28",
-      "todayEarnings": 7000,
-      "tapPoints": 0,
-      "tapCount": 0,
-      "tapDailyPoints": 0,
-      "tapDailyEarnings": 0,
+      "todayEarnings": 7100,
+      "tapPoints": 350,
+      "tapCount": 1,
+      "tapDailyPoints": 350,
+      "tapDailyEarnings": 100,
       "videoEarnings": 7000,
       "claimedVideos": [
         "bigger-fun",
@@ -623730,9 +623730,18 @@
         "e21a1d23-72e7-4fcd-9c57-954efe70e0e0",
         "d7e974cf-953d-4ae5-885e-6a945906b291",
         "e8e79a96-9497-491b-9f78-053058f20797",
-        "f64c5101-de73-404e-b5ac-3bd8079333cd"
+        "f64c5101-de73-404e-b5ac-3bd8079333cd",
+        "fee0ce5a-d2be-4da2-8cba-b83b1139ed9b"
       ],
       "history": [
+        {
+          "id": "fee0ce5a-d2be-4da2-8cba-b83b1139ed9b",
+          "title": "Tap Rewards",
+          "subtitle": "Tap Tap",
+          "amount": 100,
+          "date": "2026-11-28T20:57:45.472Z",
+          "currency": "NGN"
+        },
         {
           "id": "f64c5101-de73-404e-b5ac-3bd8079333cd",
           "title": "Video Rewards",
