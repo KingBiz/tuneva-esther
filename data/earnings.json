@@ -623442,21 +623442,31 @@
       "lastTapAt": 0
     },
     "USER-9209e159d8feb52e1da1d9a3": {
-      "balance": 1750,
+      "balance": 3500,
       "todayDate": "2026-11-28",
-      "todayEarnings": 1750,
+      "todayEarnings": 3500,
       "tapPoints": 0,
       "tapCount": 0,
       "tapDailyPoints": 0,
       "tapDailyEarnings": 0,
-      "videoEarnings": 1750,
+      "videoEarnings": 3500,
       "claimedVideos": [
-        "bigger-fun"
+        "bigger-fun",
+        "bigger-escapes"
       ],
       "processedEvents": [
-        "e21a1d23-72e7-4fcd-9c57-954efe70e0e0"
+        "e21a1d23-72e7-4fcd-9c57-954efe70e0e0",
+        "d7e974cf-953d-4ae5-885e-6a945906b291"
       ],
       "history": [
+        {
+          "id": "d7e974cf-953d-4ae5-885e-6a945906b291",
+          "title": "Video Rewards",
+          "subtitle": "For Bigger Escapes",
+          "amount": 1750,
+          "date": "2026-11-28T20:47:40.640Z",
+          "currency": "NGN"
+        },
         {
           "id": "e21a1d23-72e7-4fcd-9c57-954efe70e0e0",
           "title": "Video Rewards",
