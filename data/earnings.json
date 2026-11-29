@@ -670134,16 +670134,17 @@
       "lastTapAt": 0
     },
     "USER-ece3ea36872556a0854858bb": {
-      "balance": 4750,
+      "balance": 6500,
       "todayDate": "2026-11-29",
-      "todayEarnings": 4750,
+      "todayEarnings": 6500,
       "tapPoints": 10500,
       "tapCount": 30,
       "tapDailyPoints": 10500,
       "tapDailyEarnings": 3000,
-      "videoEarnings": 1750,
+      "videoEarnings": 3500,
       "claimedVideos": [
-        "bigger-escapes"
+        "bigger-escapes",
+        "bigger-joyrides"
       ],
       "processedEvents": [
         "c51d8bd5-e8af-47f3-8d85-554d06f46dba",
@@ -670176,9 +670177,18 @@
         "01dca00c-676d-4d4b-9c74-bd184f504c65",
         "285c2090-1f32-484a-935c-8485b8a84cf1",
         "ef25a802-69d5-4b62-b3fe-670a7839e472",
-        "332da257-68fc-4b1f-8ba0-942b38bc4efb"
+        "332da257-68fc-4b1f-8ba0-942b38bc4efb",
+        "3a95ed03-6cbd-4ab1-b42b-d0092befbdf6"
       ],
       "history": [
+        {
+          "id": "3a95ed03-6cbd-4ab1-b42b-d0092befbdf6",
+          "title": "Video Rewards",
+          "subtitle": "For Bigger Joyrides",
+          "amount": 1750,
+          "date": "2026-11-29T16:40:01.765Z",
+          "currency": "NGN"
+        },
         {
           "id": "332da257-68fc-4b1f-8ba0-942b38bc4efb",
           "title": "Tap Rewards",
