@@ -671844,6 +671844,42 @@
         }
       ],
       "lastTapAt": 0
+    },
+    "USER-eb01229770ac66c194b8a7ea": {
+      "balance": 1850,
+      "todayDate": "2026-11-29",
+      "todayEarnings": 1850,
+      "tapPoints": 350,
+      "tapCount": 1,
+      "tapDailyPoints": 350,
+      "tapDailyEarnings": 100,
+      "videoEarnings": 1750,
+      "claimedVideos": [
+        "bigger-fun"
+      ],
+      "processedEvents": [
+        "6f81b025-e3aa-48e9-8aab-48925be04053",
+        "664ac2b0-02cf-4c6a-ae6c-6a8460665eb3"
+      ],
+      "history": [
+        {
+          "id": "664ac2b0-02cf-4c6a-ae6c-6a8460665eb3",
+          "title": "Tap Rewards",
+          "subtitle": "Tap Tap",
+          "amount": 100,
+          "date": "2026-11-29T18:03:16.137Z",
+          "currency": "NGN"
+        },
+        {
+          "id": "6f81b025-e3aa-48e9-8aab-48925be04053",
+          "title": "Video Rewards",
+          "subtitle": "For Bigger Fun",
+          "amount": 1750,
+          "date": "2026-11-29T18:03:16.137Z",
+          "currency": "NGN"
+        }
+      ],
+      "lastTapAt": 0
     }
   }
 }
